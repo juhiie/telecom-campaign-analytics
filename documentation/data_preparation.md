@@ -1,0 +1,39 @@
+# Data Preparation and Synthetic Dataset Creation
+
+## 1. Background
+
+The original project was based on a telecom campaign analysis dataset containing building-level subscriber information, campaign performance metrics, customer revenue indicators, and demographic segments.
+
+To make the project suitable for public portfolio use, the original dataset was not published.
+
+## 2. Data Privacy and Synthetic Data Generation
+
+A synthetic dataset was created to preserve the analytical structure and business context of the original data without exposing confidential company or customer information.
+
+The synthetic dataset uses fictional records and values. It is not a copy of the original company's customer or business records.
+
+## 3. Data Preparation
+
+The preparation process included:
+
+- Reviewing the original dataset's column structure and business context.
+- Identifying relevant analytical fields and metrics.
+- Creating fictional building-level records and campaign measurements.
+- Maintaining appropriate data types for numerical, categorical, and financial fields.
+- Preparing the dataset in CSV format for SQL Server and Power BI analysis.
+
+## 4. Intended Analysis
+
+The prepared dataset will support analysis of:
+
+- Pre- and post-campaign subscriber changes.
+- Campaign lift and acquisition performance.
+- Revenue and campaign expenditure.
+- Estimated subscriber churn.
+- Performance across customer income, competitor, and demographic segments.
+
+## 5. Privacy Statement
+
+All records in the published dataset are synthetic. No confidential source records or personally identifiable customer information are included.
+
+The project demonstrates a portfolio workflow using a privacy-conscious, synthetic dataset.
