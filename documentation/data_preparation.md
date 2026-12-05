@@ -31,6 +31,16 @@ The prepared dataset will support analysis of:
 - Revenue and campaign expenditure.
 - Estimated subscriber churn.
 - Performance across customer income, competitor, and demographic segments.
+- 
+##4.1 Campaign Rate Validation
+
+Validated the stored `Campaign_Lift_Rate` against a recalculated rate across all 70 building records.
+
+- The stored rate is consistent with `New_TV_Subscribers / Postcampaign_TV_Subscribers_2016`, subject to minor rounding differences.
+- Building penetration was independently calculated as `New_TV_Subscribers / Suite_Count * 100`.
+- These metrics use different denominators and are therefore treated separately in subsequent analysis.
+
+**Data quality note:** The original campaign lift label may imply building penetration, but the imported rate represents the share of post-campaign subscribers who are new subscribers. Both measures will be retained with clear definitions for analysis.
 
 ## 5. Privacy Statement
 
