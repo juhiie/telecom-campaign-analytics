@@ -22,6 +22,17 @@ The preparation process included:
 - Maintaining appropriate data types for numerical, categorical, and financial fields.
 - Preparing the dataset in CSV format for SQL Server and Power BI analysis.
 
+### Subscriber Churn Validation
+
+**Validation performed:** Checked whether estimated 2018 TV subscribers matched the 2016 post-campaign subscriber count minus estimated subscribers lost to churn.
+
+**Formula:**
+
+`Estimated 2018 Subscribers = Post-campaign 2016 Subscribers - Estimated Subscribers Lost to Churn`
+
+**Result:** All 70 building records passed this validation. No discrepancies greater than 0.01 were found.
+
+**Conclusion:** The subscriber figures are internally consistent and suitable for the next stage of churn analysis.
 ## 4. Intended Analysis
 
 The prepared dataset will support analysis of:
