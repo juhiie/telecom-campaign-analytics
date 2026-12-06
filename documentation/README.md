@@ -119,7 +119,30 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Investigate what may be contributing to weaker acquisition and higher estimated churn in Competitor C buildings. Review campaign and retention approaches in Competitor B buildings for potentially useful practices.
 
+### Campaign Expenditure vs. Subscriber Acquisition and Retention
 
+**Objective:** Examine whether campaign spending is associated with subscriber acquisition and estimated customer churn.
+
+| Spending Level | Buildings | Total Spend | New Subscribers | Penetration Rate | Cost per New Subscriber | Churn Rate |
+|---|---:|---:|---:|---:|---:|---:|
+| Low Spend | 30 | $92,000 | 450 | 8.78% | $204.44 | 5.91% |
+| Medium Spend | 22 | $116,000 | 272 | 6.16% | $426.47 | 6.24% |
+| High Spend | 3 | $25,500 | 19 | 4.17% | $1,342.11 | 8.75% |
+| Very High Spend | 15 | $169,500 | 72 | 2.34% | $2,354.17 | 10.06% |
+
+**Key Findings:**
+
+- Low-spend buildings achieved the highest subscriber penetration and lowest acquisition cost.
+- Very-high-spend buildings had the lowest penetration and highest acquisition cost.
+- Estimated churn increased across the spending groups, from 5.91% in low-spend buildings to 10.06% in very-high-spend buildings.
+
+**Business Recommendation:**
+
+Review high-spending campaigns to identify opportunities to improve targeting and acquisition efficiency. Investigate why some lower-spending buildings achieve stronger results and whether their successful practices can be applied elsewhere.
+
+**Limitation:** These results show an association, not causation. Differences in building size, customer characteristics and campaign conditions may influence the results. The high-spend group also contains only three buildings.
+
+*Note: Analysis uses a synthetic practice dataset and does not represent actual telecom company performance.*
 
 
 
