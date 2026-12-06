@@ -102,6 +102,22 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Investigate factors that may contribute to lower acquisition and higher estimated churn in medium-income buildings. Explore whether successful campaign and retention approaches in high-income buildings can inform future strategies.
 
+### Competitor Segment: Acquisition and Retention Analysis
+
+**Business question:** How do campaign acquisition and estimated subscriber retention vary across competitor segments?
+
+| Competitor Segment | Buildings | Penetration Rate | Estimated Churn Rate |
+|---|---:|---:|---:|
+| Competitor B | 33 | 8.85% | 5.55% |
+| Competitor A | 21 | 5.81% | 6.94% |
+| Competitor C | 16 | 2.33% | 10.02% |
+
+**Key findings:**
+- Competitor B had the highest penetration rate (8.85%) and lowest estimated churn (5.55%).
+- Competitor C had the lowest penetration rate (2.33%) and highest estimated churn (10.02%).
+- Competitor A showed results between the other two segments.
+
+**Business recommendation:** Investigate what may be contributing to weaker acquisition and higher estimated churn in Competitor C buildings. Review campaign and retention approaches in Competitor B buildings for potentially useful practices.
 
 
 
