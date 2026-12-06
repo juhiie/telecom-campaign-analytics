@@ -64,8 +64,47 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Investigate factors contributing to higher estimated churn in Etobicoke and explore whether retention practices in lower-churn buildings can be applied elsewhere.
 
-*Note: Churn figures are estimates from a synthetic practice dataset and do not represent actual Bell Canada customer behaviour.*
+### Customer Income Segment Analysis
 
-*Note: This analysis uses a synthetic practice dataset and does not represent actual Bell Canada campaign performance.*
+**Business question:** Which customer income segment showed the strongest campaign penetration?
+
+**SQL approach:** Grouped buildings by customer income segment and calculated total new subscribers as a percentage of total suites.
+
+| Income Segment | Buildings | Total Suites | New Subscribers | Penetration |
+|---|---:|---:|---:|---:|
+| High income | 10 | 1,442 | 124 | 8.60% |
+| Low income | 37 | 7,049 | 463 | 6.57% |
+| Medium income | 23 | 4,591 | 226 | 4.92% |
+
+**Key findings:**
+- High-income buildings had the highest penetration rate at 8.60%.
+- Low-income buildings generated the highest number of new subscribers (463).
+- Medium-income buildings had the lowest penetration rate at 4.92%.
+
+**Business recommendation:** Investigate what may be driving stronger penetration in high-income buildings and explore ways to improve campaign performance in medium-income buildings.
+
+*Note: This analysis uses a synthetic practice dataset and does not establish that income causes differences in campaign performance.*
+
+### Customer Income Segment: Acquisition and Retention Analysis
+
+**Business question:** Do income segments with stronger campaign penetration also demonstrate better subscriber retention?
+
+| Income Segment | Penetration Rate | Estimated Churn Rate |
+|---|---:|---:|
+| High income | 8.60% | 5.30% |
+| Low income | 6.57% | 7.11% |
+| Medium income | 4.92% | 7.55% |
+
+**Key findings:**
+- High-income buildings had the highest penetration (8.60%) and lowest estimated churn (5.30%).
+- Medium-income buildings had the lowest penetration (4.92%) and highest estimated churn (7.55%).
+- Low-income buildings fell between the other two segments on both measures.
+
+**Business recommendation:** Investigate factors that may contribute to lower acquisition and higher estimated churn in medium-income buildings. Explore whether successful campaign and retention approaches in high-income buildings can inform future strategies.
+
+
+
+
+
 
 *Note: Results are based on a fictional synthetic dataset created for portfolio demonstration.*
