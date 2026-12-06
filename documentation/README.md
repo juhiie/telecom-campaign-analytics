@@ -46,6 +46,26 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Review the campaign activities in Toronto to identify practices that may help improve acquisition efficiency in Etobicoke. Investigate high-cost buildings before allocating additional campaign spending.
 
+### Customer Churn Analysis
+
+**Business question:** Which city had a lower estimated subscriber churn rate?
+
+**SQL approach:** Calculated the overall estimated churn rate by dividing total estimated subscriber losses by total post-campaign 2016 subscribers for each city.
+
+| City | 2016 Subscribers | Estimated Churn | Churn Rate |
+|---|---:|---:|---:|
+| Etobicoke | 2,809 | 201.97 | 7.19% |
+| Toronto | 1,153 | 76.47 | 6.63% |
+
+**Key findings:**
+- Etobicoke had a higher estimated churn rate of 7.19%.
+- Toronto had a lower estimated churn rate of 6.63%.
+- Toronto's churn rate was 0.56 percentage points lower.
+
+**Business recommendation:** Investigate factors contributing to higher estimated churn in Etobicoke and explore whether retention practices in lower-churn buildings can be applied elsewhere.
+
+*Note: Churn figures are estimates from a synthetic practice dataset and do not represent actual Bell Canada customer behaviour.*
+
 *Note: This analysis uses a synthetic practice dataset and does not represent actual Bell Canada campaign performance.*
 
 *Note: Results are based on a fictional synthetic dataset created for portfolio demonstration.*
