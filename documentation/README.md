@@ -28,7 +28,7 @@ Although Etobicoke generated more subscribers in total, Toronto performed better
 Further analysis is needed to understand the effect of campaign expenditure and subscriber churn before making budget allocation recommendations.
 ### Campaign Spending Efficiency by City
 
-##Business Analysis:
+*Business Analysis:
 
 **Business question:** Which city acquired new TV subscribers at a lower campaign cost?
 
