@@ -144,4 +144,4 @@ See the [quality assurance report](../documentation/quality-assurance.md) for ex
 
 The report uses synthetic building-level data and estimated churn. It cannot establish actual churn drivers, realized ROI or profitability. Correlation cards and narrative findings are static. The technical documentation reflects the recorded development and testing process, not a fresh inspection of the final PBIX model.
 
-The final PBIX and dashboard screenshots are pending repository upload. Once available, open the PBIX in Power BI Desktop to explore the imported snapshot; source refresh requires the appropriate database connection.
+The [PBIX report](TelecomCampaignAnalysis.pbix) and five dashboard screenshots are available in this folder. See the [project README](../README.md) for previews. Open the PBIX in Power BI Desktop to explore the imported snapshot; source refresh requires the appropriate database connection. All nine DAX definitions were verified against local model query results; the uploaded PBIX was not independently executed.
