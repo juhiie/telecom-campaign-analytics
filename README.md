@@ -6,6 +6,20 @@ An end-to-end business intelligence case study using SQL Server and Power BI to 
 
 How effectively did the campaign acquire and retain subscribers, and which areas warrant further investigation before future campaign spending?
 
+## Project Workflow
+
+```mermaid
+flowchart TD
+    A[Business Requirements and Questions] --> B[Data Preparation and Privacy]
+    B --> C[SQL Server Setup and Data Import]
+    C --> D[Data Quality Assessment]
+    D --> E[SQL Business Analysis]
+    E --> F[Power BI Development and DAX]
+    F --> G[Business Findings and Recommendations]
+    G --> H[Quality Assurance and Validation]
+    H --> I[Documentation and Publication]
+```
+
 ## Executive summary
 
 | Metric | Result |
