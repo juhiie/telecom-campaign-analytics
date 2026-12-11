@@ -1,7 +1,22 @@
-# Project Documentation
+# Business Analysis and Project Findings
 
-This folder contains the data dictionary, business requirements, analysis methodology, and project findings.
-##Project Findings
+**Central business question:** How effectively did the campaign acquire and retain subscribers, and which areas warrant further investigation before future campaign spending?
+
+This analysis uses 70 synthetic building records. All findings describe the fictional case study, not actual telecom company performance.
+
+## Overall Campaign Performance
+
+| Metric | Result |
+|---|---:|
+| Buildings | 70 |
+| Total suites | 13,082 |
+| New subscribers | 813 |
+| Campaign expenditure | $403,000 |
+| Building penetration | 6.21% |
+| Cost per new subscriber | $495.69 |
+| Estimated churn rate | 7.03% |
+
+Rates are calculated from totals, not averages of building-level rates.
 
 ## City-Level Subscriber Growth Analysis
 
@@ -23,12 +38,10 @@ This folder contains the data dictionary, business requirements, analysis method
 
 **Business interpretation:**
 
-Although Etobicoke generated more subscribers in total, Toronto performed better when comparing new subscribers against available suites.
+Although Etobicoke generated more subscribers in total, Toronto performed better when comparing new subscribers against total suites.
 
-Further analysis is needed to understand the effect of campaign expenditure and subscriber churn before making budget allocation recommendations.
-### Campaign Spending Efficiency by City
-
-# Business Analysis:
+The following sections examine expenditure and estimated churn before identifying investigation priorities.
+## Campaign Spending Efficiency by City
 
 **Business question:** Which city acquired new TV subscribers at a lower campaign cost?
 
@@ -46,7 +59,7 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Review the campaign activities in Toronto to identify practices that may help improve acquisition efficiency in Etobicoke. Investigate high-cost buildings before allocating additional campaign spending.
 
-### Customer Churn Analysis
+## Customer Churn Analysis
 
 **Business question:** Which city had a lower estimated subscriber churn rate?
 
@@ -64,7 +77,7 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Investigate factors contributing to higher estimated churn in Etobicoke and explore whether retention practices in lower-churn buildings can be applied elsewhere.
 
-### Customer Income Segment Analysis
+## Customer Income Segment Analysis
 
 **Business question:** Which customer income segment showed the strongest campaign penetration?
 
@@ -85,7 +98,7 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 *Note: This analysis uses a synthetic practice dataset and does not establish that income causes differences in campaign performance.*
 
-### Customer Income Segment: Acquisition and Retention Analysis
+## Customer Income Segment: Acquisition and Retention Analysis
 
 **Business question:** Do income segments with stronger campaign penetration also demonstrate better subscriber retention?
 
@@ -102,7 +115,7 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Investigate factors that may contribute to lower acquisition and higher estimated churn in medium-income buildings. Explore whether successful campaign and retention approaches in high-income buildings can inform future strategies.
 
-### Competitor Segment: Acquisition and Retention Analysis
+## Competitor Segment: Acquisition and Retention Analysis
 
 **Business question:** How do campaign acquisition and estimated subscriber retention vary across competitor segments?
 
@@ -119,7 +132,7 @@ Further analysis is needed to understand the effect of campaign expenditure and 
 
 **Business recommendation:** Investigate what may be contributing to weaker acquisition and higher estimated churn in Competitor C buildings. Review campaign and retention approaches in Competitor B buildings for potentially useful practices.
 
-### Campaign Expenditure vs. Subscriber Acquisition and Retention
+## Campaign Expenditure vs. Subscriber Acquisition and Retention
 
 **Objective:** Examine whether campaign spending is associated with subscriber acquisition and estimated customer churn.
 
@@ -142,8 +155,56 @@ Review high-spending campaigns to identify opportunities to improve targeting an
 
 **Limitation:** These results show an association, not causation. Differences in building size, customer characteristics and campaign conditions may influence the results. The high-spend group also contains only three buildings.
 
-*Note: Analysis uses a synthetic practice dataset and does not represent actual telecom company performance.*
 
+## Correlation Analysis
 
+**Business question:** Is campaign expenditure associated with subscriber acquisition and estimated churn at building level?
 
-*Note: Results are based on a fictional synthetic dataset created for portfolio demonstration.*
+**SQL approach:** Pearson correlation across all 70 buildings using [Query 22](../sql/SQLQuery22.sql) and [Query 23](../sql/SQLQuery23.sql).
+
+| Relationship | Correlation | Interpretation |
+|---|---:|---|
+| Expenditure vs new subscribers | -0.4493 | Negative association |
+| Expenditure vs estimated churn rate | +0.7663 | Positive association |
+
+Higher spending was associated with fewer new subscribers and higher estimated churn rates in this synthetic dataset. The results are consistent with the spending-tier analysis, where very-high-spend acquisition cost was approximately 11.5 times low-spend acquisition cost.
+
+**Business recommendation:** Investigate campaign conditions, targeting and competitor differences before changing budgets. Correlation alone cannot establish whether spending caused these outcomes.
+
+## Building-Level Performance
+
+**Business question:** Which buildings provide useful acquisition benchmarks or warrant retention investigation?
+
+| Building | Finding |
+|---|---|
+| BLDG-057 | Highest new subscriber count (53), highest penetration (18.28%) and lowest acquisition cost ($56.60) |
+| BLDG-041 | Second-highest new subscriber count (38), second-highest penetration (13.72%) and second-lowest acquisition cost ($65.79) |
+| BLDG-065 | Highest estimated churn rate (12.23%) |
+
+**Business interpretation:** BLDG-057 and BLDG-041 are useful examples of acquisition efficiency within the fictional case study. BLDG-065 is a priority for investigating retention risks. These rankings do not establish the underlying reasons for performance differences.
+
+**Business recommendation:** Compare the conditions associated with the two leading acquisition buildings and investigate potential retention issues in BLDG-065. Additional operational and customer-level evidence would be needed to identify transferable practices or actual churn drivers.
+
+## Prioritized Business Recommendations
+
+| Priority | Proposed action | Supporting finding |
+|---|---|---|
+| High | Review very-high-spend campaigns before allocating additional funds | $2,354.17 acquisition cost and 10.06% estimated churn |
+| High | Investigate retention conditions in BLDG-065 | Highest estimated churn rate, 12.23% |
+| High | Investigate weaker performance in Competitor C buildings | 2.33% penetration and 10.02% estimated churn |
+| Medium | Examine potentially transferable acquisition practices in Toronto and BLDG-057/041 | Lower acquisition costs and stronger penetration |
+| Medium | Evaluate campaign performance across income segments and investigate other explanatory factors | High-income segment has 8.60% penetration and 5.30% estimated churn; medium-income segment has 4.92% and 7.55%, respectively |
+
+Priorities are analytical judgments based on observed fictional performance, not validated estimates of financial impact. Income-segment findings are descriptive and do not justify excluding customers or assuming individual behaviour based on income.
+
+## Conclusion
+
+Within this synthetic case study, higher campaign spending did not consistently correspond to better acquisition or retention outcomes. Toronto and selected low-cost buildings demonstrate stronger acquisition efficiency, while very-high-spend buildings and Competitor C warrant further investigation.
+
+The analysis supports prioritizing further investigation rather than making immediate budget reallocations. Actual campaign ROI, profitability and reasons for customer churn remain unanswered because the necessary observed revenue, cost and customer-level evidence is unavailable.
+
+## Supporting Documentation
+
+- [Data preparation and privacy](data_preparation.md)
+- [Quality assurance and validation](quality-assurance.md)
+- [Power BI technical implementation](../powerbi/README.md)
