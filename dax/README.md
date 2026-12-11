@@ -21,6 +21,6 @@ The city and competitor penetration measures repeat the core ratio; a single reu
 
 The files are collections of individual definitions for review, not standalone executable DAX queries. Create each definition separately in Power BI Desktop. Format rate measures as percentages and acquisition cost as currency. Sort Spending_Level by Spending_Level_Sort.
 
-This inventory is based on recorded development formulas and the existing [technical documentation](../powerbi/README.md). The two visual-specific measure names and definitions are recorded from development; the final PBIX has not been inspected to confirm completeness or exact names. Implicit visual aggregations are not listed as explicit measures.
+All seven explicit measures and both calculated columns were verified against copied DAX Query View results from the local Power BI model. The names and formulas match this library. Implicit visual aggregations are not listed as explicit measures. See [validation screenshots and results](../documentation/quality-assurance.md#qa-13-dax-formula-verification). The uploaded PBIX was not independently executed.
 
 See [validation results](../documentation/quality-assurance.md) for SQL reconciliation. All data is synthetic.
