@@ -1,3 +1,3 @@
-# Daily Progress Log
+# Project progress
 
-This folder tracks daily project activities, completed tasks, challenges, and learning outcomes.
+Version 1.0 portfolio deliverables are complete. See the [project overview](../README.md) and [quality assurance report](../documentation/quality-assurance.md) for the completed work and validation record.
