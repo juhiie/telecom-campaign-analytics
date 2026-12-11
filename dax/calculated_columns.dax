@@ -1,0 +1,19 @@
+// Individual calculated column definitions in TelecomCampaignData.
+
+Spending_Level =
+SWITCH(
+    TRUE(),
+    TelecomCampaignData[Campaign_Expenditure] <= 3500, "Low Spend",
+    TelecomCampaignData[Campaign_Expenditure] <= 6000, "Medium Spend",
+    TelecomCampaignData[Campaign_Expenditure] <= 9000, "High Spend",
+    "Very High Spend"
+)
+
+Spending_Level_Sort =
+SWITCH(
+    TRUE(),
+    TelecomCampaignData[Campaign_Expenditure] <= 3500, 1,
+    TelecomCampaignData[Campaign_Expenditure] <= 6000, 2,
+    TelecomCampaignData[Campaign_Expenditure] <= 9000, 3,
+    4
+)
