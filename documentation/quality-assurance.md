@@ -21,7 +21,7 @@ Testing combined SQL cross-checks, formula review, manual Power BI interaction t
 | QA-09 | Drill-through and return navigation | Passed by manual testing and confirmation |
 | QA-10 | Formatting and usability | Reviewed |
 | QA-11 | Business findings | Verified against recorded results |
-| QA-12 | Publication readiness | In progress |
+| QA-12 | Publication readiness | Passed for repository checks |
 | QA-13 | DAX formula verification | Passed |
 
 ## QA-01: Overall KPI reconciliation
@@ -121,7 +121,7 @@ Recommendations are investigation priorities, not proven financial benefits. Act
 
 ## QA-12: Publication readiness
 
-The report author confirmed local report saving, clearing active selections, setting Executive Summary as the opening page and saving validation SQL queries. The PBIX, five dashboard screenshots, [validation SQL scripts](../sql/validation/) and DAX evidence are present in the repository. Final README and repository review remain pending.
+The report author confirmed local report saving, clearing active selections, setting Executive Summary as the opening page and saving validation SQL queries. The PBIX, five dashboard screenshots, [validation SQL scripts](../sql/validation/) and DAX evidence are present in the repository. The main README is published. Final repository review confirmed the expected files and relative documentation link targets are present. The author reviewed the rendered main README. The uploaded PBIX was not independently opened or refreshed.
 
 ## QA-13: DAX formula verification
 
@@ -143,4 +143,4 @@ The calculated column screenshot truncates the expressions; complete copied resu
 
 ## Acceptance status
 
-Analytical and functional validation is complete within the tested scope. Publication readiness remains open. No claim is made of exhaustive testing, independent user acceptance testing, production deployment or validation against real customer outcomes.
+Analytical and functional validation is complete within the tested scope. Version 1.0 portfolio publication is complete within the reviewed scope. No claim is made of exhaustive testing, independent user acceptance testing, production deployment or validation against real customer outcomes.
