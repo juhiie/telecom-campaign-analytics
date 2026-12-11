@@ -140,18 +140,6 @@ SQL and Power BI results were reconciled for overall KPIs, selected filter combi
 
 See the [quality assurance report](../documentation/quality-assurance.md) for expected and actual results, test coverage and limitations.
 
-## Skills demonstrated
-
-- Connecting to SQL Server and importing analytical data.
-- Creating DAX measures and calculated columns.
-- Applying filter context and ratio-based aggregation.
-- Configuring sorting, slicers, visual interactions and Top N filters.
-- Implementing conditional formatting and drill-through.
-- Designing executive and operational report pages.
-- Validating report calculations against SQL.
-
-These activities support practical Power BI learning; they do not imply certification or production deployment.
-
 ## Limitations and publication status
 
 The report uses synthetic building-level data and estimated churn. It cannot establish actual churn drivers, realized ROI or profitability. Correlation cards and narrative findings are static. The technical documentation reflects the recorded development and testing process, not a fresh inspection of the final PBIX model.
