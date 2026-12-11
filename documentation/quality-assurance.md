@@ -22,6 +22,7 @@ Testing combined SQL cross-checks, formula review, manual Power BI interaction t
 | QA-10 | Formatting and usability | Reviewed |
 | QA-11 | Business findings | Verified against recorded results |
 | QA-12 | Publication readiness | In progress |
+| QA-13 | DAX formula verification | Passed |
 
 ## QA-01: Overall KPI reconciliation
 
@@ -120,7 +121,25 @@ Recommendations are investigation priorities, not proven financial benefits. Act
 
 ## QA-12: Publication readiness
 
-The report author confirmed local report saving, clearing active selections, setting Executive Summary as the opening page and saving validation SQL queries. Repository publication remains in progress: final PBIX, validation scripts, screenshots and remaining documentation must be uploaded or confirmed before release.
+The report author confirmed local report saving, clearing active selections, setting Executive Summary as the opening page and saving validation SQL queries. The PBIX, five dashboard screenshots, [validation SQL scripts](../sql/validation/) and DAX evidence are present in the repository. Final README and repository review remain pending.
+
+## QA-13: DAX formula verification
+
+The Power BI Data pane and DAX Query View confirmed seven explicit measures and two calculated columns. Copied query results matched all nine definitions in the [DAX library](../dax/), ignoring whitespace and the optional positive sign on the churn correlation.
+
+**Model inventory**
+
+![DAX inventory](validation-evidence/01-dax-inventory.png)
+
+**Measure verification**
+
+![Measure validation](validation-evidence/02-measure-validation.png)
+
+**Calculated column verification**
+
+![Calculated column validation](validation-evidence/03-calculated-column-validation.png)
+
+The calculated column screenshot truncates the expressions; complete copied results were compared separately. This verifies the reported local model formulas, not an independent execution of the uploaded PBIX.
 
 ## Acceptance status
 
