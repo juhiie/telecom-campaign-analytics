@@ -29,42 +29,6 @@ See [business findings](README.md), [data preparation](data_preparation.md) and 
 | Can customer churn be predicted? | Customer-level longitudinal records and observed churn labels | Classification models with temporal validation and leakage checks |
 | How should future campaign budgets be allocated? | Response estimates, incremental costs, budget constraints and evidence of campaign effectiveness | Scenario modelling and constrained optimization |
 
-## Proposed development roadmap
+## Future work
 
-### Phase 2 — Python and financial scenario analysis
-
-- Reuse the existing synthetic dataset without changing Version 1.0.
-- Reproduce selected SQL results in Python using pandas and validate the outputs.
-- Explore spending, acquisition and estimated churn relationships using descriptive statistics and visualizations.
-- Examine whether associations persist after accounting for available building characteristics, while retaining the limitations of the synthetic sample.
-- Develop illustrative revenue, contribution margin, break-even and ROI scenarios using explicitly documented assumptions.
-
-An illustrative ROI model may use estimated incremental contribution before campaign cost, subtract campaign expenditure and divide by campaign expenditure. Assumptions about retention duration, revenue attribution and margins must be clearly separated from observed data. Scenario results must not be presented as actual campaign ROI.
-
-### Phase 3 — Relational data expansion and churn modelling
-
-- Design related building, customer, subscription, campaign and service-event tables.
-- Create separately labelled synthetic longitudinal records for modelling practice.
-- Establish an observation date, prediction horizon and churn definition.
-- Compare a simple baseline with logistic regression and tree-based models.
-- Use time-aware validation where appropriate; evaluate precision, recall, PR-AUC and calibration rather than accuracy alone.
-- Check for data leakage, segment-level performance differences and limitations before interpreting predictions.
-- Explore budget allocation scenarios subject to explicit costs and constraints.
-
-Models trained on simulated labels demonstrate workflow and evaluation methods, not real-world predictive effectiveness.
-
-### Phase 4 — AI-assisted analytics
-
-- Develop a read-only analytics assistant that retrieves project documentation and answers business questions using validated SQL and Python calculations.
-- Provide source references and distinguish calculated results from interpretation.
-- Restrict database permissions, validate generated queries and prevent unauthorized writes.
-- Evaluate answers against known SQL results and test ambiguous or unsupported questions.
-- Require the assistant to acknowledge missing evidence instead of inventing business explanations.
-
-## Version control and acceptance criteria
-
-Version 1.0 remains the baseline SQL and Power BI case study. Future phases should be developed separately, with clear dataset provenance, documented assumptions, reproducible code and validation results. New synthetic records must not be confused with observed customer data.
-
-Each extension should answer a defined business question, identify required evidence, document its methodology and limitations, and demonstrate reproducible results before publication.
-
-All future phases are proposals, not completed work.
+The next step is to explore the unanswered business questions above as additional data becomes available. Any future analysis using simulated data will be clearly labelled and kept separate from the current project.
