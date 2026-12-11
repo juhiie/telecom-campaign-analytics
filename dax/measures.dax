@@ -1,0 +1,30 @@
+// Individual Power BI measure definitions; create each separately.
+
+Building Penetration Rate =
+DIVIDE(
+    SUM('TelecomCampaignData'[New_TV_Subscribers]),
+    SUM('TelecomCampaignData'[Suite_Count])
+)
+
+Cost per New Subscriber =
+DIVIDE(
+    SUM('TelecomCampaignData'[Campaign_Expenditure]),
+    SUM('TelecomCampaignData'[New_TV_Subscribers])
+)
+
+Churn Rate =
+DIVIDE(
+    SUM('TelecomCampaignData'[Estimated_Subscribers_Lost_to_Churn]),
+    SUM('TelecomCampaignData'[Postcampaign_TV_Subscribers_2016])
+)
+
+// Separate visual-specific measures recorded during development.
+Building Penetration by City =
+DIVIDE(SUM('TelecomCampaignData'[New_TV_Subscribers]), SUM('TelecomCampaignData'[Suite_Count]))
+
+Building Penetration by Competitor =
+DIVIDE(SUM('TelecomCampaignData'[New_TV_Subscribers]), SUM('TelecomCampaignData'[Suite_Count]))
+
+// Fixed full-dataset SQL results; not filter-responsive.
+Spend vs Subscriber Correlation = -0.4493
+Spend vs Churn Correlation = 0.7663
